@@ -1,0 +1,3 @@
+interface:
+  display_name: "材料科研数据决策"
+  short_description: "面向材料科研任务选择已有数据、构建版本、审计泄漏并决定补数"

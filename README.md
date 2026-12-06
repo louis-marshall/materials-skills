@@ -10,6 +10,7 @@
 | --- | --- |
 | [`materials-task-framing`](skills/materials-task-framing/SKILL.md) | 将材料科研请求整理为明确的任务、约束、证据需求与验证计划。 |
 | [`chemistry-systems`](skills/chemistry-systems/SKILL.md) | 定义材料体系、组成、晶相及搜索空间。 |
+| [`materials-data`](skills/materials-data/SKILL.md) | 为材料科研任务选择和构建数据集，判断标签相容性、评测隔离与补数需求。 |
 | [`dataset-registry`](skills/dataset-registry/SKILL.md) | 检索并审计数据来源、标签与覆盖范围。 |
 | [`data-generation`](skills/data-generation/SKILL.md) | 规划数据生产、采样、主动学习和多保真标注。 |
 | [`property-calculation`](skills/property-calculation/SKILL.md) | 选择物性计算方法并制定可复现协议。 |
