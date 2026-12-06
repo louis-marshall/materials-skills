@@ -9,10 +9,18 @@
 | Skill | 用途 |
 | --- | --- |
 | [`materials-task-framing`](skills/materials-task-framing/SKILL.md) | 将材料科研请求整理为明确的任务、约束、证据需求与验证计划。 |
+| [`chemistry-systems`](skills/chemistry-systems/SKILL.md) | 定义材料体系、组成、晶相及搜索空间。 |
+| [`dataset-registry`](skills/dataset-registry/SKILL.md) | 检索并审计数据来源、标签与覆盖范围。 |
+| [`data-generation`](skills/data-generation/SKILL.md) | 规划数据生产、采样、主动学习和多保真标注。 |
+| [`property-calculation`](skills/property-calculation/SKILL.md) | 选择物性计算方法并制定可复现协议。 |
+| [`model-training`](skills/model-training/SKILL.md) | 设计材料模型训练、对照和评估计划。 |
+| [`scientific-validation`](skills/scientific-validation/SKILL.md) | 审计材料模型、生成结构与科学结论的证据。 |
+
+可按任务组合使用这些技能：定义体系 → 查询数据 → 补充数据或计算物性 → 训练 → 独立验证；单独任务不必执行完整流程。跨技能的数据字段和状态见 [数据契约](docs/data-contract.md)，[手工验收用例](docs/smoke-tests.md)列出了待执行的真实任务场景。
 
 ## 使用
 
-把所需 skill 文件夹放入 Agent 支持的 skills 目录，或将该目录加入 Agent 的 skill 搜索路径。使用前检查 skill 的 `SKILL.md` 中的 `name` 和 `description`，并按任务需要调用。该仓库不依赖特定 Agent、MCP 服务、数据库或计算环境。
+将整个仓库克隆到本地，并将 `skills/` 加入 Agent 的技能搜索路径；保留仓库目录结构，以便技能引用共享数据契约。使用前检查 skill 的 `SKILL.md` 中的 `name` 和 `description`，并按任务需要调用。该仓库不依赖特定 Agent、MCP 服务、数据库或计算环境。文档和验收用例是任务指引，不代表计算或模型已实际运行。
 
 ## 新增 Skill
 
@@ -28,4 +36,4 @@
 
 ## 许可证
 
-本项目以 MIT License 发布，详见 [LICENSE](LICENSE)。
+仓库初始发布的内容采用 [MIT License](LICENSE)，包括 `materials-task-framing`。从共享资料导入的六个 skills、其参考文件以及 `docs/data-contract.md`、`docs/smoke-tests.md` 未附来源许可证，其权利和再分发许可尚未核实；在完成核实前，不应视为已确认适用 MIT 许可。外部链接所指向的项目及数据仍受各自许可约束。
